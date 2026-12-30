@@ -1,0 +1,22 @@
+Performing Streamed Install
+Success
+Starting: Intent { cmp=uz.mavzugir.launcher/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: uz.mavzugir.launcher/.MainActivity
+TotalTime: 1547
+WaitTime: 1558
+Complete
+Success
+ok uy
+ok royxat
+ok orqaga
+ok panel
+ok panel_orqaga
+ok menyu
+ok saqlandi
+ok qayta_ishga
+x: 896 2105 1022 2242 
+ok tozalandi
+YÖQ eski_soz_yoq_bolsin
+    versionCode=8 minSdk=30 targetSdk=36

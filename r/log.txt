@@ -1,0 +1,60 @@
+12-30 17:22:03.475   496  1777 I ActivityManager: Killing 3337:uz.mavzugir.launcher/u0a167 (adj 0): stop uz.mavzugir.launcher due to from pid 6085
+12-30 17:22:03.480   496  1777 W ActivityTaskManager: Force removing ActivityRecord{13239c5 u0 uz.mavzugir.launcher/.BoshEkran t10 f}}: app died, no saved state
+12-30 17:22:03.483   496  1777 W ActivityTaskManager: Force removing ActivityRecord{4417c45 u0 uz.mavzugir.launcher/.MainActivity t9 f}}: app died, no saved state
+12-30 17:22:03.825  6089  6089 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:22:03.859  6089  6089 I AndroidRuntime: Using default boot image
+12-30 17:22:03.859  6089  6089 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:22:03.934  6089  6089 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:22:03.937   496   527 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=uz.mavzugir.launcher/.BoshEkran (has extras)} from uid 0
+12-30 17:22:03.938  6089  6089 D AndroidRuntime: Shutting down VM
+12-30 17:22:04.028   496   536 I ActivityManager: Start proc 6107:uz.mavzugir.launcher/u0a167 for top-activity {uz.mavzugir.launcher/uz.mavzugir.launcher.BoshEkran}
+12-30 17:22:04.397   496   534 D ArtManagerInternalImpl: /data/misc/iorapd/uz.mavzugir.launcher/8/uz.mavzugir.launcher.BoshEkran/compiled_traces/compiled_trace.pb doesn't exist
+12-30 17:22:04.434   496   534 I ActivityTaskManager: Displayed uz.mavzugir.launcher/.BoshEkran: +428ms
+12-30 17:22:09.015   433  6103 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/uz.mavzugir.launcher/8/uz.mavzugir.launcher.BoshEkran/raw_traces/1798651329014056811.perfetto_trace.pb
+12-30 17:22:10.443  6229  6229 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:22:10.444  6229  6229 I AndroidRuntime: Using default boot image
+12-30 17:22:10.444  6229  6229 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:22:10.478  6229  6229 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:22:10.780  6229  6229 D AndroidRuntime: Shutting down VM
+12-30 17:22:14.411  6248  6248 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:22:14.412  6248  6248 I AndroidRuntime: Using default boot image
+12-30 17:22:14.412  6248  6248 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:22:14.459  6248  6248 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:22:15.469  6248  6248 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@838d; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: uz.mavzugir.launcher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-30 17:22:15.472  6248  6248 D AndroidRuntime: Shutting down VM
+12-30 17:22:15.925  6273  6273 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:22:15.926  6273  6273 I AndroidRuntime: Using default boot image
+12-30 17:22:15.926  6273  6273 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:22:15.959  6273  6273 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:22:15.962  6273  6273 D AndroidRuntime: Shutting down VM
+12-30 17:22:19.620  6297  6297 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:22:19.621  6297  6297 I AndroidRuntime: Using default boot image
+12-30 17:22:19.621  6297  6297 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:22:19.654  6297  6297 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:22:20.665  6297  6297 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@8396; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: uz.mavzugir.launcher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-30 17:22:20.669  6297  6297 D AndroidRuntime: Shutting down VM
+12-30 17:22:21.132  6320  6320 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:22:21.133  6320  6320 I AndroidRuntime: Using default boot image
+12-30 17:22:21.133  6320  6320 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:22:21.172  6320  6320 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 17:22:22.179  6320  6320 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@839e; boundsInParent: Rect(0, 0 - 1080, 2400); boundsInScreen: Rect(0, 0 - 1080, 2400); packageName: uz.mavzugir.launcher; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-30 17:22:22.182  6320  6320 D AndroidRuntime: Shutting down VM
+12-30 17:22:22.627  6337  6337 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:22:22.628  6337  6337 I AndroidRuntime: Using default boot image
+12-30 17:22:22.628  6337  6337 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:22:22.667  6337  6337 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:22:22.669  6337  6337 D AndroidRuntime: Shutting down VM
+12-30 17:22:23.134  6350  6350 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:22:23.135  6350  6350 I AndroidRuntime: Using default boot image
+12-30 17:22:23.135  6350  6350 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:22:23.169  6350  6350 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:22:23.171  6350  6350 D AndroidRuntime: Shutting down VM
+12-30 17:22:24.699   496  1782 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{e161faa u0 uz.mavzugir.launcher/uz.mavzugir.launcher.BoshEkran}, surfaceController Surface(name=uz.mavzugir.launcher/uz.mavzugir.launcher.BoshEkran)/@0xd41d977
+12-30 17:22:24.702   496  2050 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{e161faa u0 uz.mavzugir.launcher/uz.mavzugir.launcher.BoshEkran}, surfaceController Surface(name=uz.mavzugir.launcher/uz.mavzugir.launcher.BoshEkran)/@0xd41d977
+12-30 17:22:24.710   496  2050 V WindowManager: Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{e161faa u0 uz.mavzugir.launcher/uz.mavzugir.launcher.BoshEkran}, surfaceController Surface(name=uz.mavzugir.launcher/uz.mavzugir.launcher.BoshEkran)/@0xd41d977
+12-30 17:22:27.734  6371  6371 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 17:22:27.735  6371  6371 I AndroidRuntime: Using default boot image
+12-30 17:22:27.735  6371  6371 I AndroidRuntime: Leaving lock profiling enabled
+12-30 17:22:27.773  6371  6371 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 17:22:27.774  6371  6371 D AndroidRuntime: Shutting down VM
+12-30 17:22:27.775   496   527 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=uz.mavzugir.launcher/.BoshEkran (has extras)} from uid 0
